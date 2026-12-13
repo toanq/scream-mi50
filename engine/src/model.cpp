@@ -1574,7 +1574,7 @@ Model::Model(const std::string& path, Load how, Store* store, const std::string*
         // the cards then share its memory, queues and CUs. Any other mismatch stays the build/config mistake below
         if (ndev == 1 && NCARD > 1)
             std::fprintf(stderr, "fnx: gfx906: built for %d cards, 1 visible: all %d logical cards on device 0 (shared VRAM; "
-                                 "FNX_PEER=0 FNX_PF_RCCL=0 required)\n", NCARD, NCARD);
+                                 "FNX_PEER and FNX_PF_RCCL auto-disabled, see engine.cu Engine::Engine)\n", NCARD, NCARD);
         else
 #endif
         if (ndev != NCARD)
